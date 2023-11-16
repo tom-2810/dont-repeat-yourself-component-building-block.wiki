@@ -6,38 +6,38 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is het header el
 
 ## Titel
 
-Logo met naam
-Alleen naam
-Alleen logo
-Volledige link
+* Logo met naam
+* Alleen naam
+* Alleen logo
+* Volledige link
 
 ## Positie
 
-Links
-Midden
-Rechts
-Dialog element
+* Links
+* Midden
+* Rechts
+* Dialog element
 
 ## Vorm
 
-Vierkant
-Rechthoek
-Alleen tekst
-Cirkel
+* Vierkant
+* Rechthoek
+* Alleen tekst
+* Cirkel
 
 ## Stacking
 
-Gestapeld
-Trap
-Naast elkaar
-Vervangend
+* Gestapeld
+* Trap
+* Naast elkaar
+* Vervangend
 
 ## Dropdown
 
-Dicht pijltje
-Dun pijltje
-Link icoon
-Geen
+* Dicht pijltje
+* Dun pijltje
+* Link icoon
+* Geen
 
 # Schetsen
 
