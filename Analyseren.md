@@ -30,7 +30,7 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is het header el
 * Gestapeld
 * Trap
 * Naast elkaar
-* Vervangend
+* Over elkaar geschoven
 
 ## Dropdown
 
