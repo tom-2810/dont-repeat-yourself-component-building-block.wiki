@@ -10,4 +10,4 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is het header el
 
 ## Heading
 
-# Conclusie
+# Breakdown schets
