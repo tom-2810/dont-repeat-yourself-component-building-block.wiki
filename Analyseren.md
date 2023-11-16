@@ -4,6 +4,41 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is het header el
 
 # Morphological chart
 
+## Titel
+
+Logo met naam
+Alleen naam
+Alleen logo
+Volledige link
+
+## Positie
+
+Links
+Midden
+Rechts
+Dialog element
+
+## Vorm
+
+Vierkant
+Rechthoek
+Alleen tekst
+Cirkel
+
+## Stacking
+
+Gestapeld
+Trap
+Naast elkaar
+Vervangend
+
+## Dropdown
+
+Dicht pijltje
+Dun pijltje
+Link icoon
+Geen
+
 # Schetsen
 
 # Breakdown schets
