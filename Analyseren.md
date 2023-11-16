@@ -20,10 +20,10 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is het header el
 
 ## Vorm
 
-* Vierkant
+* Afgerond
 * Rechthoek
 * Alleen tekst
-* Cirkel
+* Streep
 
 ## Stacking
 
