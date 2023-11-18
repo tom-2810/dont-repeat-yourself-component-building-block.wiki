@@ -49,8 +49,8 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is de navigatie.
 ## Bread-crumb scheiding
 
 * Niets
-* -
-* /
+* Streepje
+* Slash /
 * Bread-crumb benaming
 
 # Schetsen
