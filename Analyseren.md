@@ -53,6 +53,22 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is de navigatie.
 * Slash /
 * Bread-crumb benaming
 
+------------------
+
+## Home
+
+* Home icoon
+* Klein logo
+* Groot logo
+* Responsive logo
+
+## Navigatie
+
+* Overzicht links
+* Statische bread-crumbs
+* Dynamische bread-crumbs
+* 
+
 # Schetsen
 
 # Breakdown schets
