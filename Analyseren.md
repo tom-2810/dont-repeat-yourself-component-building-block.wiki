@@ -55,4 +55,8 @@ Op basis van de morphological chart heb ik diverse varianten geschetst. Ook heb 
 
 ![20231118_135805](https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/922dccf6-bbe9-49aa-bc08-e0f11671f2f3)
 
+![20231118_171228](https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/7a2066f3-18e3-4c46-9e49-aa56e6099dd8)
+
 # Breakdown schets
+
+![20231118_175401](https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/4737d62e-4fd2-472f-83cc-a000de3ee8bb)
