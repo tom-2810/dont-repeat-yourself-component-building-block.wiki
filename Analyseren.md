@@ -43,8 +43,15 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is de navigatie.
 
 * Dicht pijltje
 * Dun pijltje
-* Uniek icoon
+* Filter icoon
 * Geen
+
+## Bread-crumb scheiding
+
+* Niets
+* -
+* /
+* Bread-crumb benaming
 
 # Schetsen
 
