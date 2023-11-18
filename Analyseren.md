@@ -27,12 +27,6 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is de navigatie.
 * Rechts
 * Dialog element
 
-## Vorm
-
-* Volledige lijst
-* Afgerond kader
-* Alleen titel
-
 ## Stacking
 
 * Trap
@@ -52,22 +46,6 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is de navigatie.
 * Streepje
 * Slash /
 * Bread-crumb benaming
-
-------------------
-
-## Home
-
-* Home icoon
-* Klein logo
-* Groot logo
-* Responsive logo
-
-## Navigatie
-
-* Overzicht links
-* Statische bread-crumbs
-* Dynamische bread-crumbs
-* 
 
 # Schetsen
 
