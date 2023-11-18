@@ -6,6 +6,8 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is de navigatie.
 
 # Morphological chart
 
+![20231118_133239](https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/71546d4e-4c1c-4596-a384-0eaac846f67a)
+
 ## Home
 
 * Home icoon
