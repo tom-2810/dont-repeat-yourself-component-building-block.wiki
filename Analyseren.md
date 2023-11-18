@@ -1,17 +1,24 @@
 # Component
 
-Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is het header element. Dit omvat de statische navigatie, de dynamische bread-crumbs en de Reactive heading die de titel van iedere pagina toont.
+Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is de navigatie. Dit omvat de statische navigatie (home) en de dynamische bread-crumbs.
 
 # Morphological chart
 
-## Titel
+## Home
 
-* Logo met naam
+* Home icoon
+* Klein logo
+* Groot logo
+* Responsive logo
+
+## Bread-crumb titel
+
 * Alleen naam
 * Alleen logo
+* Logo met naam
 * Volledige link
 
-## Positie
+## Positie van bread-crumbs
 
 * Links
 * Midden
@@ -20,23 +27,21 @@ Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is het header el
 
 ## Vorm
 
-* Afgerond
-* Rechthoek
-* Alleen tekst
-* Streep
+* Volledige lijst
+* Afgerond kader
+* Alleen titel
 
 ## Stacking
 
-* Gestapeld
 * Trap
 * Naast elkaar
-* Over elkaar geschoven
+* Boven elkaar
 
-## Dropdown
+## Dropdown icoon
 
 * Dicht pijltje
 * Dun pijltje
-* Link icoon
+* Uniek icoon
 * Geen
 
 # Schetsen
