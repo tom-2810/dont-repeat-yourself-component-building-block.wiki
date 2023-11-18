@@ -2,7 +2,7 @@
 
 Het component dat ik voor Vervoerregio Amsterdam ga ontwikkelen is de navigatie. Dit omvat de statische navigatie (home) en de dynamische bread-crumbs.
 
-![image](https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/900bb148-f650-4ebc-85fb-70a08fe11d4f)
+![image](https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/1d3be164-e7ce-4454-bb41-b94fb742d1e1)
 
 # Morphological chart
 
