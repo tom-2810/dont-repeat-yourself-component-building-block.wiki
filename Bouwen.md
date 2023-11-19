@@ -15,3 +15,16 @@ Ik heb gebruik gemaakt van semantische elementen, zoals `<ul>` en `<a>` elemente
 
 Voor de tweede bread-crumb die voor de urls van één bepaalde partner is, is er een if-statement. Deze checkt of er websites opgehaald zijn, oftewel wanneer er een partner geselecteerd is en urls onder zich heeft. Pas dan word deze bread-crumb getoond, dit bevordert de "flow" 🫠
 
+```js
+{#if websites}
+```
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/lib/components/bread-crumbs.svelte#L46-L69
+
+Met reactive variables kan ik de geselecteerde items updaten door ze uit de url te halen. Door ze reactive te maken veranderen ze ook zonder een reload. En met short-hand if-statements hou ik de code overzichtelijk.
+
+```js
+$: selectedPartner = params.websiteUID
+   ? partners.websites.find(({ slug }) => slug === params.websiteUID)
+   : "";
+$: selectedUrl = params.urlUID ? params.urlUID : "";
+```
