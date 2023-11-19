@@ -10,4 +10,8 @@ Ik heb geprobeerd om de bread-crumbs op te splitsen en dus eigenlijk maar 1 brea
 Op zich een handige manier om de bread-crumbs in te stellen, maar verder in het proces stuitte ik op steeds meer problemen. De link van de url bread-crumb moet namelijk ook de url van de bijbehorende partner bevatten. Daar had ik dan weer een `root_link` voor gemaakt en met `item[title]` kon ik dan de juiste key ophalen. Terwijl ik hiermee bezig was merkte ik dat het instellen van het component, dus bijvoorbeeld met `title={"titel"}` best ingewikkeld kan worden. En aangezien Vervoerregio Amsterdam niet meer dan twee bread-crumbs, namelijk partner-url nodig heeft, stapte ik over op een andere manier.
 
 De bread-crumbs kunnen namelijk prima in één component. Het bread-crumbs-component. Dit maakt de dev-experience ook beter en de code blijft er opgeruimd door.
-# Responsive design
+
+Ik heb gebruik gemaakt van semantische elementen, zoals `<ul>` en `<a>` elementen. Er is geen client-side JavaScript nodig voor de volledige functionaliteit, wat de performance natuurlijk ten gunste komt. De logica die de dynamische bread-crumbs mogelijk maakt kan op zowel de client (voor een fijne UX), maar ook op de server gedraaid worden. Dan herlaad de browser gewoon en update de content.
+
+Voor de tweede bread-crumb die voor de urls van één bepaalde partner is, is er een if-statement. Deze checkt of er websites opgehaald zijn, oftewel wanneer er een partner geselecteerd is en urls onder zich heeft. Pas dan word deze bread-crumb getoond, dit bevordert de "flow" 🫠
+
