@@ -104,3 +104,31 @@ section {
    padding: clamp(1em, 6vw, 2em);
 }
 https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/lib/components/heading.svelte#L46
+
+# Meta data
+
+Dynamische meta data die de pagina beschrijft.
+
+```js
+<svelte:head>
+	{#if heading.url}
+		<title>Toolboard {heading.titel} {heading.url}</title>
+		<meta
+			name="description"
+			content="Toolboard met overzicht van alle principes voor url: {heading.url}. Van partner: {heading.titel}."
+		/>
+	{:else if heading.homepage}
+		<title>Urls van {heading.titel}</title>
+		<meta
+			name="description"
+			content="Overzicht van alle urls van partner: {heading.titel}."
+		/>
+	{:else}
+		<title>Partneroverzicht</title>
+		<meta
+			name="description"
+			content="Overzicht van alle Vervoerregio Amsterdam partners."
+		/>
+	{/if}
+</svelte:head>
+```
