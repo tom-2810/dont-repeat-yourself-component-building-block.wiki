@@ -133,3 +133,21 @@ Dynamische meta data die de pagina beschrijft.
 	{/if}
 </svelte:head>
 ```
+
+# Dynamische heading
+
+Door parameters mee te geven met het Heading component is de heading ook dynamisch. Per route kan ik deze aangeven en daarmee de heading aanmaken. 
+
+```js
+$: heading = {
+   titel: data.websitesData.website.titel,
+   homepage: data.urlData.url.url,
+   url: data.urlData.url.slug,
+};
+```
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/routes/%5BwebsiteUID%5D/%5BurlUID%5D/%2Bpage.svelte#L8C3-L12
+
+```html
+<Heading {heading} />
+```
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/routes/%5BwebsiteUID%5D/%5BurlUID%5D/%2Bpage.svelte#L15C5-L15C5
