@@ -11,7 +11,10 @@ Op zich een handige manier om de bread-crumbs in te stellen, maar verder in het 
 
 De bread-crumbs kunnen namelijk prima in één component. Het bread-crumbs-component. Dit maakt de dev-experience ook beter en de code blijft er opgeruimd door.
 
-Ik heb gebruik gemaakt van semantische elementen, zoals `<ul>` en `<a>` elementen. Er is geen client-side JavaScript nodig voor de volledige functionaliteit, wat de performance natuurlijk ten gunste komt. De logica die de dynamische bread-crumbs mogelijk maakt kan op zowel de client (voor een fijne UX), maar ook op de server gedraaid worden. Dan herlaad de browser gewoon en update de content.
+Ik heb gebruik gemaakt van semantische elementen, zoals `<ul>` en `<a>` elementen. Er is geen client-side JavaScript nodig voor de volledige functionaliteit, wat de performance natuurlijk ten gunste komt. De logica die de dynamische bread-crumbs mogelijk maakt kan op zowel de client (voor een fijne UX), maar ook op de server gedraaid worden. Dan herlaad de browser gewoon en update de content. 
+Daarnaast zijn de bread-crumbs toegankelijk met de tab-toets.
+
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/e9118201-cd3d-4227-b255-a4ef7a459402
 
 Voor de tweede bread-crumb die voor de urls van één bepaalde partner is, is er een if-statement. Deze checkt of er websites opgehaald zijn, oftewel wanneer er een partner geselecteerd is en urls onder zich heeft. Pas dan word deze bread-crumb getoond, dit bevordert de "flow" 🫠
 
@@ -32,6 +35,8 @@ $: selectedUrl = params.urlUID ? params.urlUID : "";
 # Responsive design
 
 In tegenstelling tot de originele versie van de header/bread-crumbs heb ik ze nu wel responsive gemaakt qua schermformaat. Bij de ontwerpfase heb ik dit al omschreven en dit heb ik ook gebouwd met media queries. Ik heb niet gekozen voor een container query, aangezien Svelte toch al scoped is en ik verander meerdere classes per scherm breedte.
+
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/866f5c78-7cb7-4622-8c4a-507cffceb465
 
 ```css
 @media only screen and (max-width: 990px) {
