@@ -104,7 +104,3 @@ section {
    padding: clamp(1em, 6vw, 2em);
 }
 https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/lib/components/heading.svelte#L46
-
-# Lighthouse
-
-<img width="520" alt="Screenshot 2023-11-19 at 21 18 58" src="https://github.com/tom-2810/dont-repeat-yourself-component-building-block/assets/112861614/cc30ac20-f662-4ae1-a354-f04715593783">
