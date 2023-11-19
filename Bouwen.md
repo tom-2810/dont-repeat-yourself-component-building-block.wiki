@@ -28,3 +28,74 @@ $: selectedPartner = params.websiteUID
    : "";
 $: selectedUrl = params.urlUID ? params.urlUID : "";
 ```
+
+# Responsive design
+
+In tegenstelling tot de originele versie van de header/bread-crumbs heb ik ze nu wel responsive gemaakt qua schermformaat. Bij de ontwerpfase heb ik dit al omschreven en dit heb ik ook gebouwd met media queries. Ik heb niet gekozen voor een container query, aangezien Svelte toch al scoped is en ik verander meerdere classes per scherm breedte.
+
+```css
+@media only screen and (max-width: 990px) {
+		.bread-crumbs {
+			grid-row: 2;
+			grid-column: span 2;
+		}
+		
+		.bread-crumbs .dropdown {
+			width: 100%;
+			min-width: min-content;
+		}
+		.bread-crumbs .dropdown ul {
+			width: 100%;
+		}
+	}
+	@media only screen and (max-width: 560px) {
+		.bread-crumbs {
+			display: flex;
+			flex-direction: column;
+		}
+		.seperator {
+			display: none;
+		}
+		button {
+			box-shadow: none;
+		}
+		ul {
+			transition: 0s;
+			position: relative;
+		}
+	}
+```
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/lib/components/bread-crumbs.svelte#L188C2-L217C3
+
+```css
+        @media only screen and (max-width: 990px) {
+                nav {
+                        display: grid;
+                        grid-template-rows: auto;
+                        gap: 0.4rem;
+                }
+                nav > a,
+                .options {
+                        grid-row: 1;
+                }
+        }
+```
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/lib/components/header.svelte#L63-L73
+
+Daarnaast heb ik meteen de heading onder handen genomen. Dit was namelijk voornamelijk de boosdoener, wat de header niet-responsive maakte. De titel was vaak te groot. Hiervoor heb ik de css `clamp()` functie gebruikt. Door een minimale font-size waarde en maximale mee te geven, heb ik de daadwerkelijke tekst responsive gemaakt en dus niet de container. Ook pas ik de padding aan, naarmate het scherm formaat veranderd.
+
+De heading titel.
+
+```css
+h1 {
+   font-size: clamp(1.3rem, 4vw, 3.8rem);
+}
+```
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/lib/components/heading.svelte#L58C2-L60C3
+
+En de padding van de heading container.
+```css
+section {
+   padding: clamp(1em, 6vw, 2em);
+}
+https://github.com/tom-2810/dont-repeat-yourself-component-building-block/blob/dfd108d5e3044aa45aa88e92c196d9b89500ec82/src/lib/components/heading.svelte#L46
